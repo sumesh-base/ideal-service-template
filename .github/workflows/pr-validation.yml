@@ -63,7 +63,7 @@ jobs:
         run: dotnet test src/IdealService.Tests/IdealService.Tests.csproj -c Release --logger "trx;LogFileName=test-results.trx" --results-directory ./TestResults
 
       - name: Publish Test Results
-        uses: dorny/test-reporter@v1
+        uses: dorny/test-reporter@v3
         if: always()
         with:
           name: PR .NET Tests
